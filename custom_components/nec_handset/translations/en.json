@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"Add NEC handset","data":{"receiver":"Infrared receiver"}}},"abort":{"no_receiver":"Enable an infrared receiver first.","already_configured":"This receiver already has a handset."}}}

@@ -1,0 +1,16 @@
+{
+  "domain": "nec_handset",
+  "name": "NEC Handset",
+  "version": "1.1.0",
+  "config_flow": true,
+  "dependencies": [
+    "infrared"
+  ],
+  "integration_type": "device",
+  "iot_class": "local_push",
+  "codeowners": [
+    "@MountComb"
+  ],
+  "documentation": "https://github.com/MountComb/ha-nec-handset",
+  "issue_tracker": "https://github.com/MountComb/ha-nec-handset/issues"
+}

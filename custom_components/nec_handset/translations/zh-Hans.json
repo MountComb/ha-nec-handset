@@ -1,0 +1,1 @@
+{"config":{"step":{"user":{"title":"添加 NEC 遥控器","data":{"receiver":"红外接收器"}}},"abort":{"no_receiver":"未找到红外接收器，请先启用红外代理。","already_configured":"该接收器已配置此遥控器。"}}}

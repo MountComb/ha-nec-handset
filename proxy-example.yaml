@@ -1,0 +1,6 @@
+# 仅在 HA 尚未出现 infrared 接收实体时使用。
+# 将 ir_rx 换成 ESPHome 配置中现有 remote_receiver 的 id。
+infrared:
+  - platform: ir_rf_proxy
+    name: IR Receiver
+    remote_receiver_id: ir_rx
